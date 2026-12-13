@@ -1,0 +1,382 @@
+{
+  "108641586": [
+    {
+      "field": "F1010-42_2335",
+      "camera": "bg",
+      "band": "V",
+      "aperture": 1.0,
+      "reference_id": "8605d1a91090f76d1fa5ff07",
+      "flux_mjy": 1.0949056918611437,
+      "flux_err_mjy": 0.10987261974130023
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bo",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "3f5230f94f5ed4d810ccad7f",
+      "flux_mjy": 0.6580635527560253,
+      "flux_err_mjy": 0.06915146149435372
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bk",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "8c6bf0fe9b2607e93868b11c",
+      "flux_mjy": 0.7050078881160848,
+      "flux_err_mjy": 0.0674284563448591
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bG",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "5c3618cbc0f1a910bb0cf910",
+      "flux_mjy": 0.6841157261748603,
+      "flux_err_mjy": 0.07422012562263293
+    }
+  ],
+  "108636942": [
+    {
+      "field": "F1010-42_2335",
+      "camera": "bg",
+      "band": "V",
+      "aperture": 1.0,
+      "reference_id": "8605d1a91090f76d1fa5ff07",
+      "flux_mjy": 1.0031760359769912,
+      "flux_err_mjy": 0.11836167906648705
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bo",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "3f5230f94f5ed4d810ccad7f",
+      "flux_mjy": 0.7067833988769853,
+      "flux_err_mjy": 0.07675650643057777
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bk",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "8c6bf0fe9b2607e93868b11c",
+      "flux_mjy": 0.7325070422832043,
+      "flux_err_mjy": 0.0697416305766503
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bG",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "5c3618cbc0f1a910bb0cf910",
+      "flux_mjy": 0.8132638012441862,
+      "flux_err_mjy": 0.0820734606376956
+    }
+  ],
+  "108641509": [
+    {
+      "field": "F1010-42_2335",
+      "camera": "bg",
+      "band": "V",
+      "aperture": 1.0,
+      "reference_id": "8605d1a91090f76d1fa5ff07",
+      "flux_mjy": 1.046490352866597,
+      "flux_err_mjy": 0.11232392284216304
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bo",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "3f5230f94f5ed4d810ccad7f",
+      "flux_mjy": 0.7550914639818306,
+      "flux_err_mjy": 0.07344981103956293
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bk",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "8c6bf0fe9b2607e93868b11c",
+      "flux_mjy": 0.7895123958641672,
+      "flux_err_mjy": 0.06877043382350444
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bG",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "5c3618cbc0f1a910bb0cf910",
+      "flux_mjy": 0.7299583161460467,
+      "flux_err_mjy": 0.080752677361402
+    }
+  ],
+  "108650763": [
+    {
+      "field": "F1010-42_2335",
+      "camera": "bg",
+      "band": "V",
+      "aperture": 1.0,
+      "reference_id": "8605d1a91090f76d1fa5ff07",
+      "flux_mjy": 1.0194192581277222,
+      "flux_err_mjy": 0.12264821653416054
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bo",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "3f5230f94f5ed4d810ccad7f",
+      "flux_mjy": 0.6382183308017768,
+      "flux_err_mjy": 0.07685756125972619
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bk",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "8c6bf0fe9b2607e93868b11c",
+      "flux_mjy": 0.6785125949836077,
+      "flux_err_mjy": 0.07024767918357828
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bG",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "5c3618cbc0f1a910bb0cf910",
+      "flux_mjy": 0.6835597257265041,
+      "flux_err_mjy": 0.08454737585433272
+    }
+  ],
+  "108641534": [
+    {
+      "field": "F1010-42_2335",
+      "camera": "bg",
+      "band": "V",
+      "aperture": 1.0,
+      "reference_id": "8605d1a91090f76d1fa5ff07",
+      "flux_mjy": 1.081160186959539,
+      "flux_err_mjy": 0.11476061403905001
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bo",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "3f5230f94f5ed4d810ccad7f",
+      "flux_mjy": 0.9642435631516452,
+      "flux_err_mjy": 0.08023281462988097
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bk",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "8c6bf0fe9b2607e93868b11c",
+      "flux_mjy": 0.8550273830196847,
+      "flux_err_mjy": 0.07055542982090242
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bG",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "5c3618cbc0f1a910bb0cf910",
+      "flux_mjy": 0.9111399097059981,
+      "flux_err_mjy": 0.08649719728443594
+    }
+  ],
+  "108650767": [
+    {
+      "field": "F1010-42_2335",
+      "camera": "bg",
+      "band": "V",
+      "aperture": 1.0,
+      "reference_id": "8605d1a91090f76d1fa5ff07",
+      "flux_mjy": 1.3568972656808909,
+      "flux_err_mjy": 0.13178907208678003
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bo",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "3f5230f94f5ed4d810ccad7f",
+      "flux_mjy": 0.975074509865252,
+      "flux_err_mjy": 0.0875374422685166
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bk",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "8c6bf0fe9b2607e93868b11c",
+      "flux_mjy": 0.9551490657271497,
+      "flux_err_mjy": 0.07736292116001792
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bG",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "5c3618cbc0f1a910bb0cf910",
+      "flux_mjy": 0.9216460525296449,
+      "flux_err_mjy": 0.0968841150136548
+    }
+  ],
+  "108650803": [
+    {
+      "field": "F1010-42_2335",
+      "camera": "bg",
+      "band": "V",
+      "aperture": 1.0,
+      "reference_id": "8605d1a91090f76d1fa5ff07",
+      "flux_mjy": 0.6917618071051049,
+      "flux_err_mjy": 0.10344595835877772
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bo",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "3f5230f94f5ed4d810ccad7f",
+      "flux_mjy": 0.5272565535721035,
+      "flux_err_mjy": 0.06794517587854056
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bk",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "8c6bf0fe9b2607e93868b11c",
+      "flux_mjy": 0.5104096435255272,
+      "flux_err_mjy": 0.06284038136155519
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bG",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "5c3618cbc0f1a910bb0cf910",
+      "flux_mjy": 0.4645653337344535,
+      "flux_err_mjy": 0.07942855429866501
+    }
+  ],
+  "108650835": [
+    {
+      "field": "F1010-42_2335",
+      "camera": "bg",
+      "band": "V",
+      "aperture": 1.0,
+      "reference_id": "8605d1a91090f76d1fa5ff07",
+      "flux_mjy": 0.6938576553645444,
+      "flux_err_mjy": 0.09789426178640781
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bo",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "3f5230f94f5ed4d810ccad7f",
+      "flux_mjy": 0.4900386461347698,
+      "flux_err_mjy": 0.06134713657912723
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bk",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "8c6bf0fe9b2607e93868b11c",
+      "flux_mjy": 0.5254977098093356,
+      "flux_err_mjy": 0.05868432346867171
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bG",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "5c3618cbc0f1a910bb0cf910",
+      "flux_mjy": 0.4565905463126525,
+      "flux_err_mjy": 0.06962437324988907
+    }
+  ],
+  "108646050": [
+    {
+      "field": "F1010-42_2335",
+      "camera": "bg",
+      "band": "V",
+      "aperture": 1.0,
+      "reference_id": "8605d1a91090f76d1fa5ff07",
+      "flux_mjy": 0.5255381074378954,
+      "flux_err_mjy": 0.09316149367851308
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bo",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "3f5230f94f5ed4d810ccad7f",
+      "flux_mjy": 0.40530997398248964,
+      "flux_err_mjy": 0.0618281602205007
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bk",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "8c6bf0fe9b2607e93868b11c",
+      "flux_mjy": 0.41990226986258106,
+      "flux_err_mjy": 0.055752838044232984
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bG",
+      "band": "g",
+      "aperture": 1.0,
+      "reference_id": "5c3618cbc0f1a910bb0cf910",
+      "flux_mjy": 0.4198576579370399,
+      "flux_err_mjy": 0.06640897713162686
+    }
+  ],
+  "108646094": [
+    {
+      "field": "F1010-42_2335",
+      "camera": "bg",
+      "band": "V",
+      "aperture": 1.5,
+      "reference_id": "8605d1a91090f76d1fa5ff07",
+      "flux_mjy": 2.006752482161166,
+      "flux_err_mjy": 0.12389246608282867
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bo",
+      "band": "g",
+      "aperture": 1.5,
+      "reference_id": "3f5230f94f5ed4d810ccad7f",
+      "flux_mjy": 1.3598721777866525,
+      "flux_err_mjy": 0.08754503218270554
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bk",
+      "band": "g",
+      "aperture": 1.5,
+      "reference_id": "8c6bf0fe9b2607e93868b11c",
+      "flux_mjy": 1.4009791475570037,
+      "flux_err_mjy": 0.0769530739710541
+    },
+    {
+      "field": "F1010-42_2335",
+      "camera": "bG",
+      "band": "g",
+      "aperture": 1.5,
+      "reference_id": "5c3618cbc0f1a910bb0cf910",
+      "flux_mjy": 1.3626075722238506,
+      "flux_err_mjy": 0.09344633121873784
+    }
+  ]
+}
